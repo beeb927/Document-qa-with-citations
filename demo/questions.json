@@ -1,0 +1,18 @@
+[
+  {"question":"What is the monthly cost of a bicycle locker?","title":"Bicycle locker handbook","fact":"18"},
+  {"question":"How long will the library keep a requested book before I have to collect it?","title":"Library hold procedure","fact":"4"},
+  {"question":"When does my room reservation expire if I am late?","title":"Library study room bookings","fact":"15"},
+  {"question":"How many working days does the technology desk need for a routine laptop fix?","title":"Laptop repair service","fact":"3"},
+  {"question":"When can allotment tenants enter or leave the growing area?","title":"Garden plot agreement","fact":"20:00"},
+  {"question":"How long does the introductory session for greenhouse volunteers take?","title":"Community greenhouse guide","fact":"45"},
+  {"question":"How soon after getting back from a work trip should I send my expense paperwork?","title":"Travel reimbursement procedure","fact":"14"},
+  {"question":"How far in advance should I submit a conference registration request?","title":"Conference registration policy","fact":"30"},
+  {"question":"For how long can I freeze my gym subscription?","title":"Sports membership policy","fact":"60"},
+  {"question":"How much advance notice do I need to rearrange a swimming lesson?","title":"Swimming lesson policy","fact":"24"},
+  {"question":"What is the largest poster width the print studio supports?","title":"Print studio guidelines","fact":"42"},
+  {"question":"What will I pay to replace my lost campus bus card for the first time?","title":"Transit pass replacement","fact":"12"},
+  {"question":"What is the phone number of the mobility office?"},
+  {"question":"What keyboard layout comes with borrowed laptops?"},
+  {"question":"Which brand of paint is stocked in the greenhouse?"},
+  {"question":"What are the prerequisites for the astronomy course?"}
+]

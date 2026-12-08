@@ -1,0 +1,422 @@
+{
+  "suite": "confirmation",
+  "documents": 10,
+  "labeled_questions": 8,
+  "models": {
+    "status": "ready",
+    "embedding_model": "all-minilm:22m",
+    "chat_model": "qwen2.5:3b",
+    "answer_strategy": "ranked",
+    "min_evidence_similarity": 0.4
+  },
+  "retrieval": {
+    "keyword": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 9.8,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "vector": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 40.3,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 45.5,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "answers": {
+    "correct_fact_and_source": 6,
+    "answerable_questions": 8,
+    "correct_abstentions": 0,
+    "unanswerable_questions": 6,
+    "total_citations": 14,
+    "median_answer_ms": 127.2,
+    "cases": [
+      {
+        "question": "What time can customers first visit the mobile bakery on weekdays?",
+        "gold_title": "Mobile bakery opening guide",
+        "gold_fact": "7:30 a.m.",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8023432632860849,
+        "latency_ms": 145.6,
+        "citation_titles": [
+          "Mobile bakery opening guide"
+        ],
+        "answer": "The mobile bakery opens at 7:30 a.m. [1]",
+        "claims": [
+          {
+            "statement": "The mobile bakery opens at 7:30 a.m.",
+            "citation": {
+              "source": 1,
+              "title": "Mobile bakery opening guide",
+              "page": 1,
+              "chunk_id": 31,
+              "quote": "The mobile bakery opens at 7:30 a.m."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How far ahead do I need to order a custom cake?",
+        "gold_title": "Mobile bakery preorder guide",
+        "gold_fact": "5 days",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8076610772011849,
+        "latency_ms": 265.8,
+        "citation_titles": [
+          "Mobile bakery preorder guide"
+        ],
+        "answer": "Orders for custom cakes must be placed at least 5 days in advance. [1]",
+        "claims": [
+          {
+            "statement": "Orders for custom cakes must be placed at least 5 days in advance.",
+            "citation": {
+              "source": 1,
+              "title": "Mobile bakery preorder guide",
+              "page": 1,
+              "chunk_id": 32,
+              "quote": "Orders for custom cakes must be placed at least 5 days in advance."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Where are donated coats collected?",
+        "gold_title": "Winter clothing donations",
+        "gold_fact": "west foyer",
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.6376524207399041,
+        "latency_ms": 147.2,
+        "citation_titles": [
+          "Winter clothing donations"
+        ],
+        "answer": "Volunteers sort coats according to size. [1]",
+        "claims": [
+          {
+            "statement": "Volunteers sort coats according to size.",
+            "citation": {
+              "source": 1,
+              "title": "Winter clothing donations",
+              "page": 1,
+              "chunk_id": 33,
+              "quote": "Volunteers sort coats according to size."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Which room should I take my donated notebooks to?",
+        "gold_title": "School supply donations",
+        "gold_fact": "room 204",
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.5190567455314473,
+        "latency_ms": 132.8,
+        "citation_titles": [
+          "School supply donations"
+        ],
+        "answer": "Bring unopened packs of markers or notebooks. [1]",
+        "claims": [
+          {
+            "statement": "Bring unopened packs of markers or notebooks.",
+            "citation": {
+              "source": 1,
+              "title": "School supply donations",
+              "page": 1,
+              "chunk_id": 34,
+              "quote": "Bring unopened packs of markers or notebooks."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What credential do researchers need for access to the manuscript archive?",
+        "gold_title": "Museum archive visits",
+        "gold_fact": "reader card",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.5043767715876913,
+        "latency_ms": 118.4,
+        "citation_titles": [
+          "Museum archive visits"
+        ],
+        "answer": "Researchers need a reader card to enter the manuscript archive. [1]",
+        "claims": [
+          {
+            "statement": "Researchers need a reader card to enter the manuscript archive.",
+            "citation": {
+              "source": 1,
+              "title": "Museum archive visits",
+              "page": 1,
+              "chunk_id": 36,
+              "quote": "Researchers need a reader card to enter the manuscript archive."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How often does the field station log rainfall?",
+        "gold_title": "Field weather station",
+        "gold_fact": "15 minutes",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.843188655543195,
+        "latency_ms": 118.4,
+        "citation_titles": [
+          "Field weather station"
+        ],
+        "answer": "The field station records rainfall every 15 minutes. [1]",
+        "claims": [
+          {
+            "statement": "The field station records rainfall every 15 minutes.",
+            "citation": {
+              "source": 1,
+              "title": "Field weather station",
+              "page": 1,
+              "chunk_id": 37,
+              "quote": "The field station records rainfall every 15 minutes."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How much does the studio charge when a locker key goes missing?",
+        "gold_title": "Woodworking studio handbook",
+        "gold_fact": "12 dollars",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7663800390542247,
+        "latency_ms": 110.3,
+        "citation_titles": [
+          "Woodworking studio handbook"
+        ],
+        "answer": "The woodworking studio charges 12 dollars to replace a lost locker key. [1]",
+        "claims": [
+          {
+            "statement": "The woodworking studio charges 12 dollars to replace a lost locker key.",
+            "citation": {
+              "source": 1,
+              "title": "Woodworking studio handbook",
+              "page": 1,
+              "chunk_id": 39,
+              "quote": "The woodworking studio charges 12 dollars to replace a lost locker key."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What tool is required to guide narrow boards through a cut?",
+        "gold_title": "Woodworking saw guide",
+        "gold_fact": "push stick",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.6501806918058899,
+        "latency_ms": 117.1,
+        "citation_titles": [
+          "Woodworking saw guide"
+        ],
+        "answer": "The woodworking studio requires a push stick when cutting narrow boards. [1]",
+        "claims": [
+          {
+            "statement": "The woodworking studio requires a push stick when cutting narrow boards.",
+            "citation": {
+              "source": 1,
+              "title": "Woodworking saw guide",
+              "page": 1,
+              "chunk_id": 40,
+              "quote": "The woodworking studio requires a push stick when cutting narrow boards."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the mobile bakery's minimum order for custom cakes?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.6854448463360967,
+        "latency_ms": 121.7,
+        "citation_titles": [
+          "Mobile bakery preorder guide"
+        ],
+        "answer": "Orders for custom cakes must be placed at least 5 days in advance. [1]",
+        "claims": [
+          {
+            "statement": "Orders for custom cakes must be placed at least 5 days in advance.",
+            "citation": {
+              "source": 1,
+              "title": "Mobile bakery preorder guide",
+              "page": 1,
+              "chunk_id": 32,
+              "quote": "Orders for custom cakes must be placed at least 5 days in advance."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the maximum number of coats each donor can bring?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.535146134335879,
+        "latency_ms": 178.7,
+        "citation_titles": [
+          "Winter clothing donations"
+        ],
+        "answer": "Volunteers sort coats according to size. [1]",
+        "claims": [
+          {
+            "statement": "Volunteers sort coats according to size.",
+            "citation": {
+              "source": 1,
+              "title": "Winter clothing donations",
+              "page": 1,
+              "chunk_id": 33,
+              "quote": "Volunteers sort coats according to size."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What brand of handheld camera can visitors rent from the museum?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.746682260222993,
+        "latency_ms": 113.7,
+        "citation_titles": [
+          "Museum painting photography"
+        ],
+        "answer": "The museum allows handheld cameras in the painting galleries. [1]",
+        "claims": [
+          {
+            "statement": "The museum allows handheld cameras in the painting galleries.",
+            "citation": {
+              "source": 1,
+              "title": "Museum painting photography",
+              "page": 1,
+              "chunk_id": 35,
+              "quote": "The museum allows handheld cameras in the painting galleries."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How much does the museum charge for a reader card?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.4792639894343299,
+        "latency_ms": 153.3,
+        "citation_titles": [
+          "Museum archive visits"
+        ],
+        "answer": "Researchers need a reader card to enter the manuscript archive. [1]",
+        "claims": [
+          {
+            "statement": "Researchers need a reader card to enter the manuscript archive.",
+            "citation": {
+              "source": 1,
+              "title": "Museum archive visits",
+              "page": 1,
+              "chunk_id": 36,
+              "quote": "Researchers need a reader card to enter the manuscript archive."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the height of the weather station's rain gauge above ground?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.5584624295007107,
+        "latency_ms": 103.6,
+        "citation_titles": [
+          "Field weather station"
+        ],
+        "answer": "The rain gauge is mounted on the east fence. [1]",
+        "claims": [
+          {
+            "statement": "The rain gauge is mounted on the east fence.",
+            "citation": {
+              "source": 1,
+              "title": "Field weather station",
+              "page": 1,
+              "chunk_id": 37,
+              "quote": "The rain gauge is mounted on the east fence."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the number of lockers at the woodworking studio?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.5466441177190934,
+        "latency_ms": 154.1,
+        "citation_titles": [
+          "Woodworking studio handbook"
+        ],
+        "answer": "The woodworking studio charges 12 dollars to replace a lost locker key. [1]",
+        "claims": [
+          {
+            "statement": "The woodworking studio charges 12 dollars to replace a lost locker key.",
+            "citation": {
+              "source": 1,
+              "title": "Woodworking studio handbook",
+              "page": 1,
+              "chunk_id": 39,
+              "quote": "The woodworking studio charges 12 dollars to replace a lost locker key."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

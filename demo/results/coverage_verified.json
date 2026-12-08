@@ -1,0 +1,359 @@
+{
+  "suite": "coverage",
+  "documents": 12,
+  "labeled_questions": 9,
+  "models": {
+    "status": "ready",
+    "embedding_model": "all-minilm:22m",
+    "chat_model": "qwen2.5:3b",
+    "answer_strategy": "verified",
+    "min_evidence_similarity": 0.4
+  },
+  "retrieval": {
+    "keyword": {
+      "recall_at_1": 0.7778,
+      "recall_at_5": 0.8889,
+      "mrr_at_5": 0.8333,
+      "median_query_ms": 7.7,
+      "gold_source_ranks": [
+        1,
+        null,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    "vector": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 36.7,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 38.7,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "answers": {
+    "correct_fact_and_source": 8,
+    "answerable_questions": 9,
+    "correct_abstentions": 6,
+    "unanswerable_questions": 6,
+    "total_citations": 8,
+    "median_answer_ms": 1647.9,
+    "cases": [
+      {
+        "question": "How much does a grown-up swimming lesson cost?",
+        "gold_title": "Community swim lessons",
+        "gold_fact": "28 dollars",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.834556128252423,
+        "latency_ms": 7629.5,
+        "citation_titles": [
+          "Community swim lessons"
+        ],
+        "answer": "An adult swim lesson costs 28 dollars. [1]",
+        "claims": [
+          {
+            "statement": "An adult swim lesson costs 28 dollars.",
+            "citation": {
+              "source": 1,
+              "title": "Community swim lessons",
+              "page": 1,
+              "chunk_id": 13,
+              "quote": "An adult swim lesson costs 28 dollars."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Where do I get my hired bike?",
+        "gold_title": "Coastal bike rentals",
+        "gold_fact": "south kiosk",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.5007782008249576,
+        "latency_ms": 1647.9,
+        "citation_titles": [
+          "Coastal bike rentals"
+        ],
+        "answer": "Rental bicycles must be collected from the south kiosk. [1]",
+        "claims": [
+          {
+            "statement": "Rental bicycles must be collected from the south kiosk.",
+            "citation": {
+              "source": 1,
+              "title": "Coastal bike rentals",
+              "page": 1,
+              "chunk_id": 16,
+              "quote": "Rental bicycles must be collected from the south kiosk."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What day does the shop place orders for new bicycle chains?",
+        "gold_title": "Coastal bike repairs",
+        "gold_fact": "Tuesdays",
+        "verified_by_fixture": false,
+        "abstained": true,
+        "evidence_similarity": 0.7830899773107957,
+        "latency_ms": 1514.2,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "Which shelf should I go to for a mug that's been fired?",
+        "gold_title": "Pottery studio pickups",
+        "gold_fact": "shelf C12",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.572971712485807,
+        "latency_ms": 2573.2,
+        "citation_titles": [
+          "Pottery studio pickups"
+        ],
+        "answer": "Finished mugs can be collected from shelf C12. [1]",
+        "claims": [
+          {
+            "statement": "Finished mugs can be collected from shelf C12.",
+            "citation": {
+              "source": 1,
+              "title": "Pottery studio pickups",
+              "page": 1,
+              "chunk_id": 17,
+              "quote": "Finished mugs can be collected from shelf C12."
+            }
+          }
+        ]
+      },
+      {
+        "question": "For how long will the studio keep my finished pottery?",
+        "gold_title": "Pottery studio pickups",
+        "gold_fact": "30 days",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.43940257718836234,
+        "latency_ms": 2105.0,
+        "citation_titles": [
+          "Pottery studio pickups"
+        ],
+        "answer": "Pieces are kept for 30 days after firing. [1]",
+        "claims": [
+          {
+            "statement": "Pieces are kept for 30 days after firing.",
+            "citation": {
+              "source": 1,
+              "title": "Pottery studio pickups",
+              "page": 1,
+              "chunk_id": 17,
+              "quote": "Pieces are kept for 30 days after firing."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Where may customers enter the greenhouse on the public open day?",
+        "gold_title": "Greenhouse open day",
+        "gold_fact": "maple entrance",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.616825062337198,
+        "latency_ms": 1939.3,
+        "citation_titles": [
+          "Greenhouse open day"
+        ],
+        "answer": "Visitors enter the greenhouse through the maple entrance. [1]",
+        "claims": [
+          {
+            "statement": "Visitors enter the greenhouse through the maple entrance.",
+            "citation": {
+              "source": 1,
+              "title": "Greenhouse open day",
+              "page": 1,
+              "chunk_id": 19,
+              "quote": "Visitors enter the greenhouse through the maple entrance."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Which room hosts the orchestra's practices?",
+        "gold_title": "Community orchestra rehearsals",
+        "gold_fact": "Birch Room",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7115588932834466,
+        "latency_ms": 1750.0,
+        "citation_titles": [
+          "Community orchestra rehearsals"
+        ],
+        "answer": "The orchestra rehearses in the Birch Room. [1]",
+        "claims": [
+          {
+            "statement": "The orchestra rehearses in the Birch Room.",
+            "citation": {
+              "source": 1,
+              "title": "Community orchestra rehearsals",
+              "page": 1,
+              "chunk_id": 21,
+              "quote": "The orchestra rehearses in the Birch Room."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Which table should I take a broken radio to?",
+        "gold_title": "Repair cafe electronics",
+        "gold_fact": "table 7",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.4330519974694489,
+        "latency_ms": 1954.1,
+        "citation_titles": [
+          "Repair cafe electronics"
+        ],
+        "answer": "Electronics repairs are handled at table 7. [1]",
+        "claims": [
+          {
+            "statement": "Electronics repairs are handled at table 7.",
+            "citation": {
+              "source": 1,
+              "title": "Repair cafe electronics",
+              "page": 1,
+              "chunk_id": 23,
+              "quote": "Electronics repairs are handled at table 7."
+            }
+          }
+        ]
+      },
+      {
+        "question": "When in the month can I bring a chair in for upholstery repair?",
+        "gold_title": "Repair cafe textiles",
+        "gold_fact": "second Sunday",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7262573742413275,
+        "latency_ms": 1951.3,
+        "citation_titles": [
+          "Repair cafe textiles"
+        ],
+        "answer": "Upholstery repair is offered on the second Sunday of each month. [1]",
+        "claims": [
+          {
+            "statement": "Upholstery repair is offered on the second Sunday of each month.",
+            "citation": {
+              "source": 1,
+              "title": "Repair cafe textiles",
+              "page": 1,
+              "chunk_id": 24,
+              "quote": "Upholstery repair is offered on the second Sunday of each month."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What size wetsuit does the pool include with an adult swim lesson?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.5877653415863375,
+        "latency_ms": 1633.3,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What brand of helmets comes with the rental bicycles?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.644450944706729,
+        "latency_ms": 1535.6,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "How much does the studio charge for holding fired mugs?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.4069381843800516,
+        "latency_ms": 1563.2,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What is the maximum group size allowed inside the greenhouse?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.41520987697908285,
+        "latency_ms": 1492.0,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "Which mobile app sells the orchestra's concession tickets?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.47527128122550977,
+        "latency_ms": 1424.9,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What wattage chargers can the electronics repair table test?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.5016383589355816,
+        "latency_ms": 1517.5,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      }
+    ]
+  }
+}

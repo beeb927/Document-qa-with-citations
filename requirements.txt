@@ -1,0 +1,5 @@
+fastapi==0.141.1
+httpx==0.28.1
+psycopg[binary]==3.3.9
+pypdf==6.21.4
+uvicorn==0.52.1

@@ -1,0 +1,76 @@
+x-model-settings: &model-settings
+  DOCQA_ANSWER_STRATEGY: "${DOCQA_ANSWER_STRATEGY:-verified}"
+  DOCQA_EMBEDDING_MODEL: "${DOCQA_EMBEDDING_MODEL:-all-minilm:22m}"
+  DOCQA_CHAT_MODEL: "${DOCQA_CHAT_MODEL:-qwen2.5:3b}"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: docqa
+      POSTGRES_PASSWORD: docqa-demo
+      POSTGRES_DB: docqa
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "docqa", "-d", "docqa"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  ollama:
+    image: ollama/ollama:0.13.3
+    healthcheck:
+      test: ["CMD-SHELL", "OLLAMA_HOST=127.0.0.1:11434 ollama list >/dev/null"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - model-data:/root/.ollama
+
+  models:
+    image: ollama/ollama:0.13.3
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      <<: *model-settings
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["/bin/sh", "-eu", "-c"]
+    command:
+      - |
+        ensure_model() {
+          if ollama show "$$1" >/dev/null 2>&1; then
+            printf '%s is ready\n' "$$1"
+          else
+            ollama pull "$$1"
+          fi
+        }
+        ensure_model "$$DOCQA_EMBEDDING_MODEL"
+        if [ "$$DOCQA_ANSWER_STRATEGY" != ranked ]; then
+          ensure_model "$$DOCQA_CHAT_MODEL"
+        fi
+
+  api:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+      models:
+        condition: service_completed_successfully
+    environment:
+      <<: *model-settings
+      DOCQA_DATABASE_URL: postgresql://docqa:docqa-demo@postgres:5432/docqa
+      DOCQA_OLLAMA_URL: http://ollama:11434
+      DOCQA_MIN_EVIDENCE_SIMILARITY: "${DOCQA_MIN_EVIDENCE_SIMILARITY:-0.40}"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    ports:
+      - "127.0.0.1:8000:8000"
+
+volumes:
+  postgres-data:
+  model-data:

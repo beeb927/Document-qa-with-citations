@@ -1,0 +1,331 @@
+{
+  "suite": "confirmation",
+  "documents": 10,
+  "labeled_questions": 8,
+  "models": {
+    "status": "ready",
+    "embedding_model": "all-minilm:22m",
+    "chat_model": "qwen2.5:3b",
+    "answer_strategy": "fallback",
+    "min_evidence_similarity": 0.4
+  },
+  "retrieval": {
+    "keyword": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 8.3,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "vector": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 38.0,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 36.0,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "answers": {
+    "correct_fact_and_source": 7,
+    "answerable_questions": 8,
+    "correct_abstentions": 6,
+    "unanswerable_questions": 6,
+    "total_citations": 7,
+    "median_answer_ms": 7854.4,
+    "cases": [
+      {
+        "question": "What time can customers first visit the mobile bakery on weekdays?",
+        "gold_title": "Mobile bakery opening guide",
+        "gold_fact": "7:30 a.m.",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8023432632860849,
+        "latency_ms": 5720.7,
+        "citation_titles": [
+          "Mobile bakery opening guide"
+        ],
+        "answer": "The mobile bakery opens at 7:30 a.m. [1]",
+        "claims": [
+          {
+            "statement": "The mobile bakery opens at 7:30 a.m.",
+            "citation": {
+              "source": 1,
+              "title": "Mobile bakery opening guide",
+              "page": 1,
+              "chunk_id": 19,
+              "quote": "The mobile bakery opens at 7:30 a.m."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How far ahead do I need to order a custom cake?",
+        "gold_title": "Mobile bakery preorder guide",
+        "gold_fact": "5 days",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8076610772011849,
+        "latency_ms": 1869.9,
+        "citation_titles": [
+          "Mobile bakery preorder guide"
+        ],
+        "answer": "Orders for custom cakes must be placed at least 5 days in advance. [1]",
+        "claims": [
+          {
+            "statement": "Orders for custom cakes must be placed at least 5 days in advance.",
+            "citation": {
+              "source": 1,
+              "title": "Mobile bakery preorder guide",
+              "page": 1,
+              "chunk_id": 20,
+              "quote": "Orders for custom cakes must be placed at least 5 days in advance."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Where are donated coats collected?",
+        "gold_title": "Winter clothing donations",
+        "gold_fact": "west foyer",
+        "verified_by_fixture": false,
+        "abstained": true,
+        "evidence_similarity": 0.6376524207399041,
+        "latency_ms": 7404.4,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "Which room should I take my donated notebooks to?",
+        "gold_title": "School supply donations",
+        "gold_fact": "room 204",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.40246666527108094,
+        "latency_ms": 11331.6,
+        "citation_titles": [
+          "School supply donations"
+        ],
+        "answer": "School supply donations should be dropped off in room 204. [1]",
+        "claims": [
+          {
+            "statement": "School supply donations should be dropped off in room 204.",
+            "citation": {
+              "source": 1,
+              "title": "School supply donations",
+              "page": 1,
+              "chunk_id": 22,
+              "quote": "School supply donations should be dropped off in room 204."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What credential do researchers need for access to the manuscript archive?",
+        "gold_title": "Museum archive visits",
+        "gold_fact": "reader card",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.5043767715876913,
+        "latency_ms": 5466.1,
+        "citation_titles": [
+          "Museum archive visits"
+        ],
+        "answer": "Researchers need a reader card to enter the manuscript archive. [1]",
+        "claims": [
+          {
+            "statement": "Researchers need a reader card to enter the manuscript archive.",
+            "citation": {
+              "source": 1,
+              "title": "Museum archive visits",
+              "page": 1,
+              "chunk_id": 24,
+              "quote": "Researchers need a reader card to enter the manuscript archive."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How often does the field station log rainfall?",
+        "gold_title": "Field weather station",
+        "gold_fact": "15 minutes",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.843188655543195,
+        "latency_ms": 2017.2,
+        "citation_titles": [
+          "Field weather station"
+        ],
+        "answer": "The field station records rainfall every 15 minutes. [1]",
+        "claims": [
+          {
+            "statement": "The field station records rainfall every 15 minutes.",
+            "citation": {
+              "source": 1,
+              "title": "Field weather station",
+              "page": 1,
+              "chunk_id": 25,
+              "quote": "The field station records rainfall every 15 minutes."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How much does the studio charge when a locker key goes missing?",
+        "gold_title": "Woodworking studio handbook",
+        "gold_fact": "12 dollars",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7663800390542247,
+        "latency_ms": 1982.8,
+        "citation_titles": [
+          "Woodworking studio handbook"
+        ],
+        "answer": "The woodworking studio charges 12 dollars to replace a lost locker key. [1]",
+        "claims": [
+          {
+            "statement": "The woodworking studio charges 12 dollars to replace a lost locker key.",
+            "citation": {
+              "source": 1,
+              "title": "Woodworking studio handbook",
+              "page": 1,
+              "chunk_id": 27,
+              "quote": "The woodworking studio charges 12 dollars to replace a lost locker key."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What tool is required to guide narrow boards through a cut?",
+        "gold_title": "Woodworking saw guide",
+        "gold_fact": "push stick",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.6501806918058899,
+        "latency_ms": 1831.8,
+        "citation_titles": [
+          "Woodworking saw guide"
+        ],
+        "answer": "The woodworking studio requires a push stick when cutting narrow boards. [1]",
+        "claims": [
+          {
+            "statement": "The woodworking studio requires a push stick when cutting narrow boards.",
+            "citation": {
+              "source": 1,
+              "title": "Woodworking saw guide",
+              "page": 1,
+              "chunk_id": 28,
+              "quote": "The woodworking studio requires a push stick when cutting narrow boards."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the mobile bakery's minimum order for custom cakes?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.6854448463360967,
+        "latency_ms": 8304.4,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What is the maximum number of coats each donor can bring?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.535146134335879,
+        "latency_ms": 10676.0,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What brand of handheld camera can visitors rent from the museum?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.746682260222993,
+        "latency_ms": 10806.3,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "How much does the museum charge for a reader card?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.4792639894343299,
+        "latency_ms": 11231.6,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What is the height of the weather station's rain gauge above ground?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.5584624295007107,
+        "latency_ms": 11092.2,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What is the number of lockers at the woodworking studio?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.5466441177190934,
+        "latency_ms": 11240.3,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      }
+    ]
+  }
+}

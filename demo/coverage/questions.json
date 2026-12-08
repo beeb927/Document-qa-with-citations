@@ -1,0 +1,17 @@
+[
+  {"question":"How much does a grown-up swimming lesson cost?","title":"Community swim lessons","fact":"28 dollars"},
+  {"question":"Where do I get my hired bike?","title":"Coastal bike rentals","fact":"south kiosk"},
+  {"question":"What day does the shop place orders for new bicycle chains?","title":"Coastal bike repairs","fact":"Tuesdays"},
+  {"question":"Which shelf should I go to for a mug that's been fired?","title":"Pottery studio pickups","fact":"shelf C12"},
+  {"question":"For how long will the studio keep my finished pottery?","title":"Pottery studio pickups","fact":"30 days"},
+  {"question":"Where may customers enter the greenhouse on the public open day?","title":"Greenhouse open day","fact":"maple entrance"},
+  {"question":"Which room hosts the orchestra's practices?","title":"Community orchestra rehearsals","fact":"Birch Room"},
+  {"question":"Which table should I take a broken radio to?","title":"Repair cafe electronics","fact":"table 7"},
+  {"question":"When in the month can I bring a chair in for upholstery repair?","title":"Repair cafe textiles","fact":"second Sunday"},
+  {"question":"What size wetsuit does the pool include with an adult swim lesson?"},
+  {"question":"What brand of helmets comes with the rental bicycles?"},
+  {"question":"How much does the studio charge for holding fired mugs?"},
+  {"question":"What is the maximum group size allowed inside the greenhouse?"},
+  {"question":"Which mobile app sells the orchestra's concession tickets?"},
+  {"question":"What wattage chargers can the electronics repair table test?"}
+]

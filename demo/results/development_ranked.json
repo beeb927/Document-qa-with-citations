@@ -1,0 +1,445 @@
+{
+  "suite": "development",
+  "documents": 16,
+  "labeled_questions": 12,
+  "models": {
+    "status": "ready",
+    "embedding_model": "all-minilm:22m",
+    "chat_model": "qwen2.5:3b",
+    "answer_strategy": "ranked",
+    "min_evidence_similarity": 0.4
+  },
+  "retrieval": {
+    "keyword": {
+      "recall_at_1": 0.75,
+      "recall_at_5": 0.8333,
+      "mrr_at_5": 0.7917,
+      "median_query_ms": 7.7,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        null,
+        1,
+        null,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "vector": {
+      "recall_at_1": 0.9167,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9583,
+      "median_query_ms": 40.0,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 0.8333,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9167,
+      "median_query_ms": 54.4,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  "answers": {
+    "correct_fact_and_source": 11,
+    "answerable_questions": 12,
+    "correct_abstentions": 3,
+    "unanswerable_questions": 4,
+    "total_citations": 13,
+    "median_answer_ms": 136.8,
+    "cases": [
+      {
+        "question": "What is the monthly cost of a bicycle locker?",
+        "gold_title": "Bicycle locker handbook",
+        "gold_fact": "18",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8786849342771265,
+        "latency_ms": 466.0,
+        "citation_titles": [
+          "Bicycle locker handbook"
+        ],
+        "answer": "Monthly bicycle lockers cost 18 dollars. [1]",
+        "claims": [
+          {
+            "statement": "Monthly bicycle lockers cost 18 dollars.",
+            "citation": {
+              "source": 1,
+              "title": "Bicycle locker handbook",
+              "page": 1,
+              "chunk_id": 1,
+              "quote": "Monthly bicycle lockers cost 18 dollars."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How long will the library keep a requested book before I have to collect it?",
+        "gold_title": "Library hold procedure",
+        "gold_fact": "4",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8062385602440952,
+        "latency_ms": 483.4,
+        "citation_titles": [
+          "Library hold procedure"
+        ],
+        "answer": "The library reserves a requested book on its pickup shelf for 4 calendar days after sending the notification. [1]",
+        "claims": [
+          {
+            "statement": "The library reserves a requested book on its pickup shelf for 4 calendar days after sending the notification.",
+            "citation": {
+              "source": 1,
+              "title": "Library hold procedure",
+              "page": 1,
+              "chunk_id": 3,
+              "quote": "The library reserves a requested book on its pickup shelf for 4 calendar days after sending the notification."
+            }
+          }
+        ]
+      },
+      {
+        "question": "When does my room reservation expire if I am late?",
+        "gold_title": "Library study room bookings",
+        "gold_fact": "15",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.4200253159276241,
+        "latency_ms": 137.2,
+        "citation_titles": [
+          "Library study room bookings"
+        ],
+        "answer": "Bookings lapse if nobody arrives within 15 minutes. [1]",
+        "claims": [
+          {
+            "statement": "Bookings lapse if nobody arrives within 15 minutes.",
+            "citation": {
+              "source": 1,
+              "title": "Library study room bookings",
+              "page": 1,
+              "chunk_id": 4,
+              "quote": "Bookings lapse if nobody arrives within 15 minutes."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How many working days does the technology desk need for a routine laptop fix?",
+        "gold_title": "Laptop repair service",
+        "gold_fact": "3",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8494846128696097,
+        "latency_ms": 155.7,
+        "citation_titles": [
+          "Laptop repair service"
+        ],
+        "answer": "The technology desk completes routine laptop repairs within 3 business days. [1]",
+        "claims": [
+          {
+            "statement": "The technology desk completes routine laptop repairs within 3 business days.",
+            "citation": {
+              "source": 1,
+              "title": "Laptop repair service",
+              "page": 1,
+              "chunk_id": 5,
+              "quote": "The technology desk completes routine laptop repairs within 3 business days."
+            }
+          }
+        ]
+      },
+      {
+        "question": "When can allotment tenants enter or leave the growing area?",
+        "gold_title": "Garden plot agreement",
+        "gold_fact": "20:00",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.5311980460182257,
+        "latency_ms": 136.3,
+        "citation_titles": [
+          "Garden plot agreement"
+        ],
+        "answer": "Renters can access the garden between 07:00 and 20:00. [1]",
+        "claims": [
+          {
+            "statement": "Renters can access the garden between 07:00 and 20:00.",
+            "citation": {
+              "source": 1,
+              "title": "Garden plot agreement",
+              "page": 1,
+              "chunk_id": 7,
+              "quote": "Renters can access the garden between 07:00 and 20:00."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How long does the introductory session for greenhouse volunteers take?",
+        "gold_title": "Community greenhouse guide",
+        "gold_fact": "45",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.6864327615778735,
+        "latency_ms": 130.4,
+        "citation_titles": [
+          "Community greenhouse guide"
+        ],
+        "answer": "Greenhouse volunteers must complete a 45-minute orientation before their first shift. [1]",
+        "claims": [
+          {
+            "statement": "Greenhouse volunteers must complete a 45-minute orientation before their first shift.",
+            "citation": {
+              "source": 1,
+              "title": "Community greenhouse guide",
+              "page": 1,
+              "chunk_id": 8,
+              "quote": "Greenhouse volunteers must complete a 45-minute orientation before their first shift."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How soon after getting back from a work trip should I send my expense paperwork?",
+        "gold_title": "Travel reimbursement procedure",
+        "gold_fact": "14",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.6135694895040207,
+        "latency_ms": 119.8,
+        "citation_titles": [
+          "Travel reimbursement procedure"
+        ],
+        "answer": "Submit travel reimbursement receipts within 14 calendar days of returning from a conference. [2]",
+        "claims": [
+          {
+            "statement": "Submit travel reimbursement receipts within 14 calendar days of returning from a conference.",
+            "citation": {
+              "source": 2,
+              "title": "Travel reimbursement procedure",
+              "page": 1,
+              "chunk_id": 9,
+              "quote": "Submit travel reimbursement receipts within 14 calendar days of returning from a conference."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How far in advance should I submit a conference registration request?",
+        "gold_title": "Conference registration policy",
+        "gold_fact": "30",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8018301428591167,
+        "latency_ms": 127.1,
+        "citation_titles": [
+          "Conference registration policy"
+        ],
+        "answer": "Conference registration requests must arrive at least 30 days before the departure date. [1]",
+        "claims": [
+          {
+            "statement": "Conference registration requests must arrive at least 30 days before the departure date.",
+            "citation": {
+              "source": 1,
+              "title": "Conference registration policy",
+              "page": 1,
+              "chunk_id": 10,
+              "quote": "Conference registration requests must arrive at least 30 days before the departure date."
+            }
+          }
+        ]
+      },
+      {
+        "question": "For how long can I freeze my gym subscription?",
+        "gold_title": "Sports membership policy",
+        "gold_fact": "60",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.6899222647053165,
+        "latency_ms": 154.4,
+        "citation_titles": [
+          "Sports membership policy"
+        ],
+        "answer": "The athletics centre allows members to pause their gym membership once per year for up to 60 days. [1]",
+        "claims": [
+          {
+            "statement": "The athletics centre allows members to pause their gym membership once per year for up to 60 days.",
+            "citation": {
+              "source": 1,
+              "title": "Sports membership policy",
+              "page": 1,
+              "chunk_id": 11,
+              "quote": "The athletics centre allows members to pause their gym membership once per year for up to 60 days."
+            }
+          }
+        ]
+      },
+      {
+        "question": "How much advance notice do I need to rearrange a swimming lesson?",
+        "gold_title": "Swimming lesson policy",
+        "gold_fact": "24",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.70295536455761,
+        "latency_ms": 141.4,
+        "citation_titles": [
+          "Swimming lesson policy"
+        ],
+        "answer": "A missed swimming lesson can be rescheduled only when notice is received 24 hours before the original session. [1]",
+        "claims": [
+          {
+            "statement": "A missed swimming lesson can be rescheduled only when notice is received 24 hours before the original session.",
+            "citation": {
+              "source": 1,
+              "title": "Swimming lesson policy",
+              "page": 1,
+              "chunk_id": 12,
+              "quote": "A missed swimming lesson can be rescheduled only when notice is received 24 hours before the original session."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the largest poster width the print studio supports?",
+        "gold_title": "Print studio guidelines",
+        "gold_fact": "42",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8657999426495638,
+        "latency_ms": 139.3,
+        "citation_titles": [
+          "Print studio guidelines"
+        ],
+        "answer": "In the print studio, the maximum poster width is 42 inches. [1]",
+        "claims": [
+          {
+            "statement": "In the print studio, the maximum poster width is 42 inches.",
+            "citation": {
+              "source": 1,
+              "title": "Print studio guidelines",
+              "page": 1,
+              "chunk_id": 13,
+              "quote": "In the print studio, the maximum poster width is 42 inches."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What will I pay to replace my lost campus bus card for the first time?",
+        "gold_title": "Transit pass replacement",
+        "gold_fact": "12",
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.7369759333223355,
+        "latency_ms": 131.1,
+        "citation_titles": [
+          "Campus identification card replacement"
+        ],
+        "answer": "Replacing a lost campus identification card costs 25 dollars. [1]",
+        "claims": [
+          {
+            "statement": "Replacing a lost campus identification card costs 25 dollars.",
+            "citation": {
+              "source": 1,
+              "title": "Campus identification card replacement",
+              "page": 1,
+              "chunk_id": 16,
+              "quote": "Replacing a lost campus identification card costs 25 dollars."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the phone number of the mobility office?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": false,
+        "abstained": false,
+        "evidence_similarity": 0.6459394617508248,
+        "latency_ms": 118.8,
+        "citation_titles": [
+          "Bicycle locker handbook"
+        ],
+        "answer": "To register, bring a photo ID to the mobility office. [2]",
+        "claims": [
+          {
+            "statement": "To register, bring a photo ID to the mobility office.",
+            "citation": {
+              "source": 2,
+              "title": "Bicycle locker handbook",
+              "page": 1,
+              "chunk_id": 1,
+              "quote": "To register, bring a photo ID to the mobility office."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What keyboard layout comes with borrowed laptops?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.3183833069363907,
+        "latency_ms": 120.1,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "Which brand of paint is stocked in the greenhouse?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.30244323776465015,
+        "latency_ms": 129.7,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What are the prerequisites for the astronomy course?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.2103015663999746,
+        "latency_ms": 137.8,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      }
+    ]
+  }
+}

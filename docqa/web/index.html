@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document Q&amp;A</title>
+  <link rel="stylesheet" href="/assets/workspace.css">
+  <script type="module" src="/assets/workspace.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/" aria-label="Document Q&A home"><span class="brand-mark" aria-hidden="true">Q</span> Document Q&amp;A</a>
+    <a class="api-link" href="/docs">API reference</a>
+  </header>
+  <main class="layout">
+    <aside class="library" aria-labelledby="documents-heading">
+      <div class="section-heading"><h2 id="documents-heading">Documents</h2><span class="count" id="document-count" aria-label="Loaded documents">0</span></div>
+      <form id="upload-form">
+        <label class="upload-picker" for="pdf">Choose a PDF <span aria-hidden="true">+</span></label>
+        <input id="pdf" class="visually-hidden" type="file" accept=".pdf,application/pdf" required>
+        <p class="hint" id="file-hint">Text PDFs up to 5 MB</p>
+        <button class="secondary" id="upload-button" disabled>Index document</button>
+      </form>
+      <ul id="documents" class="documents"></ul>
+      <div class="sample">
+        <h3>Try an example</h3>
+        <p>Load a two-page archive guide to see how citations work.</p>
+        <button type="button" class="secondary" id="sample-button">Load sample PDF</button>
+        <a href="/assets/archive-guide.pdf">View sample PDF</a>
+      </div>
+      <p id="upload-status" class="status" role="status"></p>
+    </aside>
+    <section class="workspace" aria-labelledby="workspace-heading">
+      <div class="intro">
+        <h1 id="workspace-heading">Ask your documents</h1>
+        <p>Get an answer grounded in a source you can read.</p>
+      </div>
+      <form id="ask-form" class="card composer">
+        <label for="question">Question</label>
+        <textarea id="question" placeholder="What would you like to find out?" maxlength="500" required rows="3"></textarea>
+        <div class="form-actions">
+          <div class="search-options">
+            <div class="mode">
+              <label for="document-scope">Search in</label>
+              <select id="document-scope" disabled>
+                <option value="">All documents</option>
+              </select>
+            </div>
+            <div class="mode">
+              <label for="mode">Search mode</label>
+              <select id="mode">
+                <option value="hybrid">Hybrid</option>
+                <option value="vector">Vector</option>
+                <option value="keyword">Keyword</option>
+              </select>
+            </div>
+          </div>
+          <button class="primary" id="ask-button" disabled>Ask question</button>
+        </div>
+      </form>
+      <section class="card answer" aria-labelledby="answer-heading">
+        <div class="section-heading"><h2 id="answer-heading">Answer</h2><span class="badge" id="answer-badge" hidden></span></div>
+        <p id="answer-status" class="status" role="status">Index a PDF or load the sample to start.</p>
+        <div id="answer-text"></div>
+      </section>
+    </section>
+    <aside class="card evidence" aria-labelledby="evidence-heading">
+      <div class="section-heading"><h2 id="evidence-heading" tabindex="-1">Evidence</h2><span class="evidence-icon" aria-hidden="true">❝</span></div>
+      <p id="evidence-status" class="status" role="status">Select a citation to inspect the passage it came from.</p>
+      <div id="evidence-body" hidden>
+        <h3 id="evidence-title"></h3>
+        <p id="evidence-page" class="hint"></p>
+        <blockquote id="evidence-passage"></blockquote>
+      </div>
+    </aside>
+  </main>
+  <dialog id="remove-dialog" aria-labelledby="remove-heading" aria-describedby="remove-description">
+    <form id="remove-form">
+      <h2 id="remove-heading">Remove document?</h2>
+      <p id="remove-description">This removes the indexed passages for <strong id="remove-title"></strong> from this workspace.</p>
+      <p id="remove-error" class="status" role="status"></p>
+      <div class="dialog-actions">
+        <button id="cancel-remove" type="button" class="secondary" autofocus>Cancel</button>
+        <button id="confirm-remove" class="danger">Remove document</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,467 @@
+{
+  "suite": "holdout",
+  "documents": 18,
+  "labeled_questions": 12,
+  "models": {
+    "status": "ready",
+    "embedding_model": "all-minilm:22m",
+    "chat_model": "qwen2.5:3b",
+    "answer_strategy": "fallback",
+    "min_evidence_similarity": 0.4
+  },
+  "retrieval": {
+    "keyword": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 7.3,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "vector": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 39.2,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "median_query_ms": 39.3,
+      "gold_source_ranks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "answers": {
+    "correct_fact_and_source": 11,
+    "answerable_questions": 12,
+    "correct_abstentions": 8,
+    "unanswerable_questions": 8,
+    "total_citations": 11,
+    "median_answer_ms": 8234.4,
+    "cases": [
+      {
+        "question": "What temperature does the studio use for firing glazed pottery?",
+        "gold_title": "Ceramics firing desk",
+        "gold_fact": "1,220 degrees Celsius",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8239128496769496,
+        "latency_ms": 8556.7,
+        "citation_titles": [
+          "Ceramics firing desk"
+        ],
+        "answer": "The studio fires glazed ceramics at 1,220 degrees Celsius. [1]",
+        "claims": [
+          {
+            "statement": "The studio fires glazed ceramics at 1,220 degrees Celsius.",
+            "citation": {
+              "source": 1,
+              "title": "Ceramics firing desk",
+              "page": 1,
+              "chunk_id": 1,
+              "quote": "The studio fires glazed ceramics at 1,220 degrees Celsius."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Where do orchard volunteers gather to start pruning?",
+        "gold_title": "Orchard volunteer guide",
+        "gold_fact": "north gate",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8152398073443465,
+        "latency_ms": 1721.1,
+        "citation_titles": [
+          "Orchard volunteer guide"
+        ],
+        "answer": "Orchard volunteers meet at the north gate before pruning. [1]",
+        "claims": [
+          {
+            "statement": "Orchard volunteers meet at the north gate before pruning.",
+            "citation": {
+              "source": 1,
+              "title": "Orchard volunteer guide",
+              "page": 1,
+              "chunk_id": 3,
+              "quote": "Orchard volunteers meet at the north gate before pruning."
+            }
+          }
+        ]
+      },
+      {
+        "question": "By when should a loaned camera body be brought back?",
+        "gold_title": "Photography equipment agreement",
+        "gold_fact": "72 hours",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.706538162620924,
+        "latency_ms": 1953.0,
+        "citation_titles": [
+          "Photography equipment agreement"
+        ],
+        "answer": "Borrowed camera bodies must be returned to the media counter within 72 hours. [1]",
+        "claims": [
+          {
+            "statement": "Borrowed camera bodies must be returned to the media counter within 72 hours.",
+            "citation": {
+              "source": 1,
+              "title": "Photography equipment agreement",
+              "page": 1,
+              "chunk_id": 5,
+              "quote": "Borrowed camera bodies must be returned to the media counter within 72 hours."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What should people bring to wrap up their seed donations?",
+        "gold_title": "Community seed exchange",
+        "gold_fact": "paper envelopes",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7546974917456,
+        "latency_ms": 1824.6,
+        "citation_titles": [
+          "Community seed exchange"
+        ],
+        "answer": "Bring clean paper envelopes to package donated seeds. [1]",
+        "claims": [
+          {
+            "statement": "Bring clean paper envelopes to package donated seeds.",
+            "citation": {
+              "source": 1,
+              "title": "Community seed exchange",
+              "page": 1,
+              "chunk_id": 7,
+              "quote": "Bring clean paper envelopes to package donated seeds."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Which entrance should the cast use for evening rehearsal?",
+        "gold_title": "Theatre rehearsal handbook",
+        "gold_fact": "loading dock",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.6196161404076023,
+        "latency_ms": 1837.1,
+        "citation_titles": [
+          "Theatre rehearsal handbook"
+        ],
+        "answer": "Theatre cast members enter through the loading dock for evening rehearsals. [1]",
+        "claims": [
+          {
+            "statement": "Theatre cast members enter through the loading dock for evening rehearsals.",
+            "citation": {
+              "source": 1,
+              "title": "Theatre rehearsal handbook",
+              "page": 1,
+              "chunk_id": 9,
+              "quote": "Theatre cast members enter through the loading dock for evening rehearsals."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What is the exchange window for a faulty soldering iron?",
+        "gold_title": "Electronics workshop returns",
+        "gold_fact": "21 days",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7004655968583443,
+        "latency_ms": 2105.6,
+        "citation_titles": [
+          "Electronics workshop returns"
+        ],
+        "answer": "Defective soldering irons can be exchanged within 21 days of checkout. [1]",
+        "claims": [
+          {
+            "statement": "Defective soldering irons can be exchanged within 21 days of checkout.",
+            "citation": {
+              "source": 1,
+              "title": "Electronics workshop returns",
+              "page": 1,
+              "chunk_id": 11,
+              "quote": "Defective soldering irons can be exchanged within 21 days of checkout."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Which ramp is used to get wheelchair users aboard the boat?",
+        "gold_title": "Ferry assistance guide",
+        "gold_fact": "lower ramp",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7777449515606993,
+        "latency_ms": 8261.2,
+        "citation_titles": [
+          "Ferry assistance guide"
+        ],
+        "answer": "The ferry crew boards wheelchair users via the lower ramp. [1]",
+        "claims": [
+          {
+            "statement": "The ferry crew boards wheelchair users via the lower ramp.",
+            "citation": {
+              "source": 1,
+              "title": "Ferry assistance guide",
+              "page": 1,
+              "chunk_id": 13,
+              "quote": "The ferry crew boards wheelchair users via the lower ramp."
+            }
+          }
+        ]
+      },
+      {
+        "question": "At what resolution does the archive digitize historic maps?",
+        "gold_title": "Historic map scanning",
+        "gold_fact": "600 dpi",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8094184805295198,
+        "latency_ms": 5751.8,
+        "citation_titles": [
+          "Historic map scanning"
+        ],
+        "answer": "Historic maps are scanned at 600 dpi by the archives team. [1]",
+        "claims": [
+          {
+            "statement": "Historic maps are scanned at 600 dpi by the archives team.",
+            "citation": {
+              "source": 1,
+              "title": "Historic map scanning",
+              "page": 1,
+              "chunk_id": 15,
+              "quote": "Historic maps are scanned at 600 dpi by the archives team."
+            }
+          }
+        ]
+      },
+      {
+        "question": "What does it cost to rent a produce stall for one day?",
+        "gold_title": "Farmers market stall policy",
+        "gold_fact": "35 dollars",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.8382963728767268,
+        "latency_ms": 2005.3,
+        "citation_titles": [
+          "Farmers market stall policy"
+        ],
+        "answer": "A single-day produce stall fee is 35 dollars. [1]",
+        "claims": [
+          {
+            "statement": "A single-day produce stall fee is 35 dollars.",
+            "citation": {
+              "source": 1,
+              "title": "Farmers market stall policy",
+              "page": 1,
+              "chunk_id": 17,
+              "quote": "A single-day produce stall fee is 35 dollars."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Where are tomato seeds kept at the seed bank?",
+        "gold_title": "Community seed storage",
+        "gold_fact": "glass jars",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7870594064002018,
+        "latency_ms": 2059.8,
+        "citation_titles": [
+          "Community seed storage"
+        ],
+        "answer": "The community seed bank keeps tomato seeds in glass jars. [1]",
+        "claims": [
+          {
+            "statement": "The community seed bank keeps tomato seeds in glass jars.",
+            "citation": {
+              "source": 1,
+              "title": "Community seed storage",
+              "page": 1,
+              "chunk_id": 8,
+              "quote": "The community seed bank keeps tomato seeds in glass jars."
+            }
+          }
+        ]
+      },
+      {
+        "question": "Which file format is used when saving scanned photographs?",
+        "gold_title": "Historic photo scanning",
+        "gold_fact": "TIFF",
+        "verified_by_fixture": true,
+        "abstained": false,
+        "evidence_similarity": 0.7374715738786897,
+        "latency_ms": 1970.1,
+        "citation_titles": [
+          "Historic photo scanning"
+        ],
+        "answer": "Photograph files are saved in TIFF format. [1]",
+        "claims": [
+          {
+            "statement": "Photograph files are saved in TIFF format.",
+            "citation": {
+              "source": 1,
+              "title": "Historic photo scanning",
+              "page": 1,
+              "chunk_id": 16,
+              "quote": "Photograph files are saved in TIFF format."
+            }
+          }
+        ]
+      },
+      {
+        "question": "On what day do teams turn the compost?",
+        "gold_title": "Compost volunteer guide",
+        "gold_fact": "Wednesday mornings",
+        "verified_by_fixture": false,
+        "abstained": true,
+        "evidence_similarity": 0.8530994808705048,
+        "latency_ms": 8207.6,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What brand of cobalt glaze does the ceramics studio stock?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.7506916118183121,
+        "latency_ms": 11075.7,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "How many hours does an orchard pruning shift last?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.44824700415159335,
+        "latency_ms": 10813.4,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What is the late fee for bringing back a microphone?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.7008815472614082,
+        "latency_ms": 12320.1,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What is the phone number for the theatre ticket booth?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.5463914713821099,
+        "latency_ms": 11403.8,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "Which ferry terminal sells discounted tickets?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.434641660930484,
+        "latency_ms": 15101.8,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "Which scanner model does the archive use for historic maps?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.7137948785571258,
+        "latency_ms": 14094.3,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "How much do farmers market stallholders pay for electricity?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.5322446657343964,
+        "latency_ms": 12428.7,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      },
+      {
+        "question": "What is the maximum battery capacity allowed in a borrowed camera body?",
+        "gold_title": null,
+        "gold_fact": null,
+        "verified_by_fixture": true,
+        "abstained": true,
+        "evidence_similarity": 0.45269300948861757,
+        "latency_ms": 11605.7,
+        "citation_titles": [],
+        "answer": "",
+        "claims": []
+      }
+    ]
+  }
+}

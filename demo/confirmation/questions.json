@@ -1,0 +1,16 @@
+[
+  {"question":"What time can customers first visit the mobile bakery on weekdays?","title":"Mobile bakery opening guide","fact":"7:30 a.m."},
+  {"question":"How far ahead do I need to order a custom cake?","title":"Mobile bakery preorder guide","fact":"5 days"},
+  {"question":"Where are donated coats collected?","title":"Winter clothing donations","fact":"west foyer"},
+  {"question":"Which room should I take my donated notebooks to?","title":"School supply donations","fact":"room 204"},
+  {"question":"What credential do researchers need for access to the manuscript archive?","title":"Museum archive visits","fact":"reader card"},
+  {"question":"How often does the field station log rainfall?","title":"Field weather station","fact":"15 minutes"},
+  {"question":"How much does the studio charge when a locker key goes missing?","title":"Woodworking studio handbook","fact":"12 dollars"},
+  {"question":"What tool is required to guide narrow boards through a cut?","title":"Woodworking saw guide","fact":"push stick"},
+  {"question":"What is the mobile bakery's minimum order for custom cakes?"},
+  {"question":"What is the maximum number of coats each donor can bring?"},
+  {"question":"What brand of handheld camera can visitors rent from the museum?"},
+  {"question":"How much does the museum charge for a reader card?"},
+  {"question":"What is the height of the weather station's rain gauge above ground?"},
+  {"question":"What is the number of lockers at the woodworking studio?"}
+]
